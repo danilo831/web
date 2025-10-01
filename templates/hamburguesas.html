@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<head>
+  <title>Patata y Carne</title>
+  <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+<header>
+  <center>
+  <a href="/logout" style="color:red; font-weight:bold;">Cerrar sesión</a>
+  </center>
+  <h1>Patata y Carne</h1>  <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Patata y Carne">
+  <p>¡Las mejor para tu paladar!</p>
+  <div class="mapa">
+    <div class="whatsapp-mapa">
+      <a href="https://wa.me/529232061425" class="button-order"> Reportar 
+        <img src="{{ url_for('static', filename='img/Whatsapp.svg.webp') }}" alt="whatsapp-logo" style="width: 60px; vertical-align: middle; margin-right: 5px;">
+      </a>
+    <iframe src="https://www.google.com/maps/embed?pb=!4v1758911587220!6m8!1m7!1sZF8PEe53o1mVGYTX96zgSw!2m2!1d18.16386503320666!2d-94.13477322269793!3f3.764784915299739!4f-3.6051324866251235!5f0.7820865974627469" width="350" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    </div>
+  </div>
+</header>
+
+<section class="menu-section">
+  <h2 class="section-title">Hamburguesas</h2>
+  <div class="grid">
+    <div class="item">
+      <img src="{{ url_for('static', filename='img/hamburclasica.jpg') }}" alt="Hamburguesa Clásica">
+      <h3>Hamburguesa Clásica</h3>
+
+      <form method="POST" action="/pedido">
+      <input type="hidden" name="producto" value="Hamburguesa Clásica">
+      <ul>
+        <li>Pan <input type="checkbox" name="ingredientes" value="Pan"></li>
+        <li>Carne <input type="checkbox" name="ingredientes" value="Carne"></li>
+        <li>Jamon <input type="checkbox" name="ingredientes" value="Jamon"></li>
+        <li>Queso Amarillo <input type="checkbox" name="ingredientes" value="Queso Amarillo"></li>
+        <li>Cebolla caramelizada <input type="checkbox" name="ingredientes" value="cebolla caramelizada"></li>
+        <li>Lechuga <input type="checkbox" name="ingredientes" value="Lechuga"></li>
+        <li>Aderezo Especial <input type="checkbox" name="ingredientes" value="Aderezo especial"></li>
+      </ul>
+<h4 style="margin-top: 1em;">Datos de Envío:</h4>
+
+<div class="flex-row">
+    <input type="text" name="colonia" placeholder="Colonia" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="calle" placeholder="Calle y Número" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="entre_calles" placeholder="Entre qué calles" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <textarea name="referencias" placeholder="Referencias (Color de casa, coche, etc.)" required class="lf--input"></textarea>
+</div>
+      <button type="submit">Pedir</button>
+      </form> 
+      <div class="price">$75</div>
+    </div>
+     <div class="item">
+      <img src="{{ url_for('static', filename='img/hamburbbq.jpg') }}" alt="Hamburguesa BBQ">
+      <h3>Hamburguesa BBQ</h3>
+      <form method="POST" action="/pedido">
+      <input type="hidden" name="producto" value="Hamburguesa BBQ">
+      <ul>
+        <li>Pan <input type="checkbox" name="ingredientes" value="Pan"></li>
+        <li>Carne <input type="checkbox" name="ingredientes" value="Carne"></li>
+        <li>Salsa BBQ <input type="checkbox" name="ingredientes" value="Salsa BBQ"></li>
+        <li>Tocino <input type="checkbox" name="ingredientes" value="Tocino"></li>
+        <li>Jamon <input type="checkbox" name="ingredientes" value="Jamon"></li>
+        <li>Queso Amarillo <input type="checkbox" name="ingredientes" value="Queso Amarillo"></li>
+        <li>Cebolla caramelizada <input type="checkbox" name="ingredientes" value="cebolla caramelizada"></li>
+        <li>Lechuga <input type="checkbox" name="ingredientes" value="Lechuga"></li>
+        <li>Aderezo Especial <input type="checkbox" name="ingredientes" value="Aderezo especial"></li>
+      </ul>
+<h4 style="margin-top: 1em;">Datos de Envío:</h4>
+
+<div class="flex-row">
+    <input type="text" name="colonia" placeholder="Colonia" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="calle" placeholder="Calle y Número" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="entre_calles" placeholder="Entre qué calles" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <textarea name="referencias" placeholder="Referencias (Color de casa, coche, etc.)" required class="lf--input"></textarea>
+</div>
+      <button type="submit">Pedir</button>
+      </form> 
+      <div class="price">$80</div>
+    </div>
+     <div class="item">
+      <img src="{{ url_for('static', filename='img/hamburpiña.jpg') }}" alt="Hamburguesa Hawaiana">
+      <h3>Hamburguesa Hawaiana</h3>
+      <form method="POST" action="/pedido"></form>
+      <input type="hidden" name="producto" value="Hamburguesa Hawaiana">
+      <ul>
+        <li>Pan <input type="checkbox" name="ingredientes" value="Pan"></li>
+        <li>Carne <input type="checkbox" name="ingredientes" value="Carne"></li>
+        <li>Piña Asada <input type="checkbox" name="ingredientes" value="Salsa BBQ"></li>
+        <li>Tocino <input type="checkbox" name="ingredientes" value="Tocino"></li>
+        <li>Jamon <input type="checkbox" name="ingredientes" value="Jamon"></li>
+        <li>Queso Amarillo <input type="checkbox" name="ingredientes" value="Queso Amarillo"></li>
+        <li>Cebolla caramelizada <input type="checkbox" name="ingredientes" value="cebolla caramelizada"></li>
+        <li>Lechuga <input type="checkbox" name="ingredientes" value="Lechuga"></li>
+        <li>Aderezo Especial <input type="checkbox" name="ingredientes" value="Aderezo especial"></li>
+      </ul>
+<h4 style="margin-top: 1em;">Datos de Envío:</h4>
+
+<div class="flex-row">
+    <input type="text" name="colonia" placeholder="Colonia" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="calle" placeholder="Calle y Número" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="entre_calles" placeholder="Entre qué calles" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <textarea name="referencias" placeholder="Referencias (Color de casa, coche, etc.)" required class="lf--input"></textarea>
+</div>
+      <button type="submit">Pedir</button>
+      </form>
+      <div class="price">$80</div>
+    </div>
+     <div class="item">
+      <img src="{{ url_for('static', filename='img/hamburdoble.jpg') }}" alt="Hamburguesa Doble Carne">
+      <h3>Hamburguesa Doble Carne</h3>
+    <form method="POST" action="/pedido">
+    <input type="hidden" name="producto" value="Hamburguesa Doble Carne">
+    <ul>
+      <li>Pan <input type="checkbox" name="ingredientes" value="Pan"></li>
+      <li>Doble Carne <input type="checkbox" name="ingredientes" value="Doble Carne"></li>
+      <li>Jamon <input type="checkbox" name="ingredientes" value="Jamon"></li>
+      <li>Doble Queso Amarillo <input type="checkbox" name="ingredientes" value="Doble Queso Amarillo"></li>
+      <li>Cebolla caramelizada <input type="checkbox" name="ingredientes" value="cebolla caramelizada"></li>
+      <li>Lechuga <input type="checkbox" name="ingredientes" value="Lechuga"></li>
+      <li>Aderezo Especial <input type="checkbox" name="ingredientes" value="Aderezo especial"></li>
+    </ul>
+<h4 style="margin-top: 1em;">Datos de Envío:</h4>
+
+<div class="flex-row">
+    <input type="text" name="colonia" placeholder="Colonia" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="calle" placeholder="Calle y Número" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="entre_calles" placeholder="Entre qué calles" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <textarea name="referencias" placeholder="Referencias (Color de casa, coche, etc.)" required class="lf--input"></textarea>
+</div>
+    <button type="submit">Pedir</button>
+    </form>
+      <div class="price">$90</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section">
+  <h2 class="section-title">Hot Dogs</h2>
+  <div class="grid">
+    <div class="item">
+      <img src= "{{ url_for('static', filename='img/dogcasero.jpg') }}" alt="Dog Casero">
+      <h3>Dog Casero</h3>
+      <form method="POST" action="/pedido">
+      <input type="hidden" name="producto" value="Dog Casero">
+      <ul>
+        <li>Pan <input type="checkbox" name="ingredientes" value="Pan"></li>
+        <li>Salchicha <input type="checkbox" name="ingredientes" value="Salchicha"></li>
+        <li>Cebolla caramelizada<input type="checkbox" name="ingredientes" value="Cebolla caramelizada"></li>
+        <li>Tocino <input type="checkbox" name="ingredientes" value="Tocino"></li>
+        <li>Jalapeño <input type="checkbox" name="ingredientes" value="Jalapeño"></li>
+        <li>Aderezo especial <input type="checkbox" name="ingredientes" value="Aderezo especial"></li>
+      </ul>
+<h4 style="margin-top: 1em;">Datos de Envío:</h4>
+
+<div class="flex-row">
+    <input type="text" name="colonia" placeholder="Colonia" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="calle" placeholder="Calle y Número" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="entre_calles" placeholder="Entre qué calles" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <textarea name="referencias" placeholder="Referencias (Color de casa, coche, etc.)" required class="lf--input"></textarea>
+</div>
+      <button type="submit">Pedir</button>
+      </form>
+      <div class="price">$20</div>
+    </div>
+    <div class="item">
+      <img src="{{ url_for('static', filename='img/dogbbq.jpg') }}" alt="Dog BBQ">
+      <h3>Dog BBQ</h3>
+      <form>
+      <input type="hidden" name="producto" value="Dog BBQ">
+      <ul>
+        <li>Pan <input type="checkbox" name="ingredientes" value="Pan"></li>
+        <li>Salchicha <input type="checkbox" name="ingredientes" value="Salchicha"></li>
+        <li>Cebolla caramelizada<input type="checkbox" name="ingredientes" value="Cebolla caramelizada"></li>
+        <li>Tocino <input type="checkbox" name="ingredientes" value="TOcino"></li>
+        <li>Salsa BBQ<input type="checkbox" name="ingredientes" value="Salsa BBQ"></li>
+        <li>Aderezo especial <input type="checkbox" name="ingredientes" value="Aderezo especial"></li>
+      </ul>
+<h4 style="margin-top: 1em;">Datos de Envío:</h4>
+
+<div class="flex-row">
+    <input type="text" name="colonia" placeholder="Colonia" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="calle" placeholder="Calle y Número" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="entre_calles" placeholder="Entre qué calles" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <textarea name="referencias" placeholder="Referencias (Color de casa, coche, etc.)" required class="lf--input"></textarea>
+</div>
+      <button type="submit">Pedir</button>
+      </form> 
+      <div class="price">$25</div>
+    </div> 
+    <div class="item">
+      <img src="{{ url_for('static', filename='img/dogpiña.jpg') }}" alt="Dog Hawaiano">
+      <h3>Dog Hawaiano</h3>
+      <form>
+      <input type="hidden" name="producto" value="Dog Hawaiano">
+      <ul>
+        <li>Pan <input type="checkbox" name="ingredientes" value="Pan"></li>
+        <li>Salchicha <input type="checkbox" name="ingredientes" value="Salchicha"></li>
+        <li>Cebolla caramelizada<input type="checkbox" name="ingredientes" value="Cebolla caramelizada"></li>
+        <li>Tocino <input type="checkbox" name="ingredientes" value="TOcino"></li>
+        <li>Piña Asada<input type="checkbox" name="ingredientes" value="Piña Asada"></li>
+        <li>Aderezo especial <input type="checkbox" name="ingredientes" value="Aderezo especial"></li>
+      </ul>
+<h4 style="margin-top: 1em;">Datos de Envío:</h4>
+
+<div class="flex-row">
+    <input type="text" name="colonia" placeholder="Colonia" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="calle" placeholder="Calle y Número" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="entre_calles" placeholder="Entre qué calles" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <textarea name="referencias" placeholder="Referencias (Color de casa, coche, etc.)" required class="lf--input"></textarea>
+</div>
+</section>
+
+<section class="menu-section">
+  <h2 class="section-title">Papas Fritas</h2>
+  <div class="grid">
+    <div class="item">
+      <img src="{{ url_for('static', filename='img/papas.jpg') }}" alt="Papas Clásicas">
+      <h3>Papas Clásicas</h3>
+      <form>
+      <ul>
+      <li>Papas fritas</li>
+        <li>Catsup <input type="checkbox" name="ingredientes" value="Catsup"></li>
+        <li>Salsa Ranch<input type="checkbox" name="ingredientes" value="Salsa Ranch"></li>
+        <li>Queso Cheddar <input type="checkbox" name="ingredientes" value="Queso Cheddar"></li>
+      </ul>
+<h4 style="margin-top: 1em;">Datos de Envío:</h4>
+
+<div class="flex-row">
+    <input type="text" name="colonia" placeholder="Colonia" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="calle" placeholder="Calle y Número" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <input type="text" name="entre_calles" placeholder="Entre qué calles" required class="lf--input">
+</div>
+
+<div class="flex-row">
+    <textarea name="referencias" placeholder="Referencias (Color de casa, coche, etc.)" required class="lf--input"></textarea>
+</div>
+      <button type="submit">Pedir</button>
+      </form>
+      <div class="price">$40</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Servicio a domicilio con costo extra<br>
+  De martes a domingo, 6:00 PM – 10:30 PM<br>
+  Redes sociales: <br>
+   <a href="https://wa.me/529232061425">WhatsApp: Patata y Carne</a> <br>
+  <a href="https://www.facebook.com/share/1BsboTxqGQ/"> Facebook: Patata y Carne </a> <br>
+  <a href="https://www.instagram.com/patataycarne_/"> Instagram: patataycarne_ </a> <br>
+</footer>
+
+</body>
+</html>

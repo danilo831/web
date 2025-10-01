@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registro - Patata y Carne</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style_login.css') }}">
+</head>
+<body>
+  <div class="login-form">
+  
+  <h2><span class="letra">Registrarse</span></h2>
+  
+  <form method="POST">
+    
+    <div class="flex-row">
+      <input type="text" name="nombre" placeholder="Nombre completo" required class="lf--input">
+    </div>
+    
+    <div class="flex-row">
+      <input type="email" name="email" placeholder="Correo" required class="lf--input">
+    </div>
+    
+    <div class="flex-row">
+      <input type="password" name="password" placeholder="Contraseña" required class="lf--input">
+    </div>
+    
+    <button type="submit" class="lf--submit">Registrar</button>
+  </form>
+  
+  <a href="/login" class="lf--forgot">Iniciar Sesión</a>
+  </div>
+</body>
+</html>
